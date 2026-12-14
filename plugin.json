@@ -1,0 +1,32 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "beam-by-beacons",
+  "displayName": "Beam by Beacons",
+  "version": "1.0.0",
+  "description": "Manage your Beacons Link in Bio, Media Kit, Shop, Brand Deals, Email Marketing, and talent agency rosters directly in Antigravity.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Show my Beacons account overview, connected socials, and recent analytics",
+    "Review my Link in Bio blocks and Media Kit and suggest improvements",
+    "Summarize my active brand deals, store orders, and recent payouts"
+  ],
+  "author": {
+    "name": "Beacons",
+    "url": "https://beacons.ai"
+  },
+  "homepage": "https://beacons.ai/beam",
+  "repository": "https://github.com/Beacons-AI/beam-by-beacons-mcp",
+  "license": "Proprietary",
+  "keywords": [
+    "beacons",
+    "beam",
+    "creator",
+    "link-in-bio",
+    "media-kit",
+    "store",
+    "brand-deals",
+    "email-marketing",
+    "talent-management",
+    "mcp"
+  ]
+}
