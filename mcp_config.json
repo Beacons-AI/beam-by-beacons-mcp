@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "beacons": {
+    "api": {
       "serverUrl": "https://beacons.ai/api/v001/creator/mcp"
     }
   }

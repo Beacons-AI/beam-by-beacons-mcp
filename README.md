@@ -15,7 +15,7 @@ Connect Antigravity to your [Beacons](https://beacons.ai) account with the offic
 
 ## What's Included
 
-### Hosted MCP Server (`beacons`)
+### Hosted MCP Server (`api`)
 Connects over Streamable HTTP to `https://beacons.ai/api/v001/creator/mcp` with OAuth 2.1 authentication.
 
 **For Creators (included on every Beacons plan):**
@@ -27,7 +27,7 @@ Connects over Streamable HTTP to `https://beacons.ai/api/v001/creator/mcp` with 
 - **Meeting Notes & Reminders**: Review meeting briefs, transcripts, call notes, and reminders.
 
 **For Talent Agencies (paid Beacons for Managers plans):**
-- **Roster CRM**: List/search creators, invite, add, or remove talent, and manage CRM profiles and manual social stats.
+- **Roster CRM**: List/search creators, invite, add, or remove talent, and manage CRM profiles, custom fields, social handles, and manual social stats.
 - **Pitching & Agency Media Kits**: Create and update branded pitch rosters, decks, agency Media Kits, and organization Brand Kits.
 - **Campaign Reporting**: Track roster posts, brand mentions, organization analytics, and live brand campaign reports.
 

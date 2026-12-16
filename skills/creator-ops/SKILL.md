@@ -11,7 +11,7 @@ description: >-
 
 # Beacons Creator Operations
 
-Use the bundled `beacons` MCP server to inspect and manage the signed-in creator's Beacons account. All self-scoped tools automatically derive identity from the OAuth connection and work on every Beacons plan.
+Use the bundled `api` MCP server (Beam by Beacons) to inspect and manage the signed-in creator's Beacons account. All self-scoped tools automatically derive identity from the OAuth connection and work on every Beacons plan.
 
 ## Core Guardrails
 

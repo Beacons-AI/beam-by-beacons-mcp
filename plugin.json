@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "beam-by-beacons",
   "displayName": "Beam by Beacons",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Manage your Beacons Link in Bio, Media Kit, Shop, Brand Deals, Email Marketing, and talent agency rosters directly in Antigravity.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
