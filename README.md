@@ -27,7 +27,7 @@ Connects over Streamable HTTP to `https://beacons.ai/api/v001/creator/mcp` with 
 - **Meeting Notes & Reminders**: Review meeting briefs, transcripts, call notes, and reminders.
 
 **For Talent Agencies (paid Beacons for Managers plans):**
-- **Roster CRM**: List/search creators, invite or add talent, manage custom fields, CRM profiles, and manual social stats.
+- **Roster CRM**: List/search creators, invite, add, or remove talent, and manage CRM profiles and manual social stats.
 - **Pitching & Agency Media Kits**: Create and update branded pitch rosters, decks, agency Media Kits, and organization Brand Kits.
 - **Campaign Reporting**: Track roster posts, brand mentions, organization analytics, and live brand campaign reports.
 
@@ -44,8 +44,8 @@ Connects over Streamable HTTP to `https://beacons.ai/api/v001/creator/mcp` with 
 ## Example Prompts
 
 - *"Show my Beacons account overview, connected socials, and recent analytics."*
-- *"Review my Link in Bio blocks and Media Kit and suggest improvements."*
-- *"Summarize my active brand deals, store orders, and recent payouts."*
+- *"Review my Beacons Link in Bio blocks and Media Kit and suggest improvements."*
+- *"Summarize my active Beacons brand deals, store orders, and recent payouts."*
 - *"List my Beacons for Managers organizations and pull a campaign performance summary for our latest report."*
 
 ## Links & Support
